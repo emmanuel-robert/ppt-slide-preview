@@ -41,8 +41,10 @@ Requires 64-bit Windows 10 or 11 on an x64 (Intel/AMD) PC.
 
 The app checks this repository at sign-in and every 6 hours and installs new
 versions silently. To update right away, open the Start menu and run
-**PPT Slide Preview - Check for updates** (from version 0.3.1). To turn that off, set the DWORD value `AutoUpdate` to `0`
-under `HKEY_CURRENT_USER\Software\PptSlidePreview`.
+**PPT Slide Preview - Check for updates** (from version 0.3.1).
+
+To turn automatic updates off, set the DWORD value `AutoUpdate` to `0` under
+`HKEY_CURRENT_USER\Software\PptSlidePreview`.
 
 ## Uninstall
 
