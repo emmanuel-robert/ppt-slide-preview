@@ -15,6 +15,9 @@ source code is private.
   / `−` / `0`. Double-click a gallery slide to open it in the column.
 - **Click a slide to copy it.** Paste into PowerPoint for an editable slide
   (with its layout and design), or anywhere else as a picture.
+- **Copy several slides:** Shift+click selects a range, Ctrl+click adds or
+  removes a slide, Ctrl+A selects all, Esc clears. Click **Copy N slides** at
+  the bottom of the pane, or press Ctrl+C.
 - **Space to download:** in an Explorer file list, Space downloads the
   selected online-only OneDrive / Dropbox files (Explorer never previews
   those), without pinning them, so the sync client can free the space later.
@@ -37,7 +40,8 @@ Requires 64-bit Windows 10 or 11 on an x64 (Intel/AMD) PC.
 ## Updates
 
 The app checks this repository at sign-in and every 6 hours and installs new
-versions silently. To turn that off, set the DWORD value `AutoUpdate` to `0`
+versions silently. To update right away, open the Start menu and run
+**PPT Slide Preview - Check for updates** (from version 0.3.1). To turn that off, set the DWORD value `AutoUpdate` to `0`
 under `HKEY_CURRENT_USER\Software\PptSlidePreview`.
 
 ## Uninstall
