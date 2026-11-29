@@ -3,11 +3,21 @@
 What changed in each version of PPT Slide Preview. Installed copies update
 themselves; the installers are on the [Releases](../../releases) page.
 
-## 0.4.1 - 2026-11-29
+## 0.4.2 - 2026-11-29
+
+### Improved
+- Updates install without a command window flashing up.
+- The "Check for updates" Start menu entry and the entry in Installed apps
+  have an icon.
 
 ### Fixed
 - Some slides could look slightly different from one preview to the next (a
   title shifted, a bullet missing). They now render the same way every time.
+
+## 0.4.1 - 2026-11-29
+
+Maintenance release, no visible changes. (The rendering fix first announced
+here is in 0.4.2.)
 
 ## 0.4.0 - 2026-11-29
 
