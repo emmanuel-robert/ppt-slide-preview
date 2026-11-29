@@ -3,8 +3,8 @@
 PowerPoint slides in the Windows Explorer preview pane, plus one-key download
 of online-only OneDrive / Dropbox files.
 
-This repository only hosts the installers ([Releases](../../releases)); the
-source code is private.
+This repository only hosts the installers ([Releases](../../releases)) and the
+[changelog](CHANGELOG.md); the source code is private.
 
 ## Features
 
