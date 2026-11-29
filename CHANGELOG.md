@@ -3,6 +3,23 @@
 What changed in each version of PPT Slide Preview. Installed copies update
 themselves; the installers are on the [Releases](../../releases) page.
 
+## 0.4.0 - 2026-11-29
+
+### New
+- Slide sections: in decks that use sections, the gallery groups slides under
+  a title bar per section (name and slide count). Click a bar to collapse or
+  expand that section; Ctrl+click, or the new first toolbar button, collapses
+  or expands them all.
+
+### Improved
+- Slide rendering is closer to PowerPoint: charts (bar order, axis ranges,
+  missing data points, theme colours in bar and pie charts), bullets and
+  indents, line spacing, gradients, tables, subtitles, symbol-font bullets and
+  previews of embedded objects.
+
+### Fixed
+- Photos now appear with the same orientation as in PowerPoint.
+
 ## 0.3.1 - 2026-11-28
 
 ### New
