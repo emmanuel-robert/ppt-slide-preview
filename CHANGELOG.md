@@ -3,6 +3,12 @@
 What changed in each version of PPT Slide Preview. Installed copies update
 themselves; the installers are on the [Releases](../../releases) page.
 
+## 0.4.1 - 2026-11-29
+
+### Fixed
+- Some slides could look slightly different from one preview to the next (a
+  title shifted, a bullet missing). They now render the same way every time.
+
 ## 0.4.0 - 2026-11-29
 
 ### New
