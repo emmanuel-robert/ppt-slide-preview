@@ -3,6 +3,10 @@
 What changed in each version of PPT Slide Preview. Installed copies update
 themselves; the installers are on the [Releases](../../releases) page.
 
+## 0.5.1 - 2026-12-02
+### Improved
+- Previewing a file no longer takes the keyboard: the arrow keys keep moving through the files in Explorer. Click into the preview to scroll it with the keyboard or to use its shortcuts.
+
 ## 0.5.0 - 2026-12-01
 ### New
 - Copy without master: a toggle in the toolbar copies slides with their master merged in. Logos and backgrounds become part of the slide and theme colours become fixed colours, so slides keep their look when pasted into another template. Slide numbers and copyright lines are left out. Ctrl+Shift+C makes the other kind of copy.
