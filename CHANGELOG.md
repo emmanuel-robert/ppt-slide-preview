@@ -3,6 +3,10 @@
 What changed in each version of PPT Slide Preview. Installed copies update
 themselves; the installers are on the [Releases](../../releases) page.
 
+## 0.5.2 - 2026-12-02
+### Improved
+- Check for updates is now in the preview's settings (the gear icon), instead of the Start menu.
+
 ## 0.5.1 - 2026-12-02
 ### Improved
 - Previewing a file no longer takes the keyboard: the arrow keys keep moving through the files in Explorer. Click into the preview to scroll it with the keyboard or to use its shortcuts.
