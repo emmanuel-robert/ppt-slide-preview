@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.4.3 - 2026-12-01
+### New
+- Slides are drawn with the fonts embedded in the presentation, so decks with brand fonts look right even when the font isn't installed.
+### Improved
+- Slide rendering looks closer to PowerPoint: shadows, glows and reflections; 3-D bevels, extrusions and materials; WordArt text effects; gradient, pattern and custom-dash outlines; picture transparency, brightness/contrast and colour effects; tiled picture fills.
+- Charts: scatter and bubble charts, axis titles, legends and trendlines.
+- Text: multi-column text boxes, tab sizes, East Asian line breaking, highlight and underline colours, rotated and clipped text.
+- Tables: table backgrounds and shadows, right-to-left tables.
+### Fixed
+- Slides are shown in the order the presentation lists them.
+- Slide numbers follow the presentation's starting number.
+- Slide and layout colour mappings are applied.
+
 What changed in each version of PPT Slide Preview. Installed copies update
 themselves; the installers are on the [Releases](../../releases) page.
 
