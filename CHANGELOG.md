@@ -1,5 +1,8 @@
 # Changelog
 
+What changed in each version of PPT Slide Preview. Installed copies update
+themselves; the installers are on the [Releases](../../releases) page.
+
 ## 0.4.3 - 2026-12-01
 ### New
 - Slides are drawn with the fonts embedded in the presentation, so decks with brand fonts look right even when the font isn't installed.
@@ -12,9 +15,6 @@
 - Slides are shown in the order the presentation lists them.
 - Slide numbers follow the presentation's starting number.
 - Slide and layout colour mappings are applied.
-
-What changed in each version of PPT Slide Preview. Installed copies update
-themselves; the installers are on the [Releases](../../releases) page.
 
 ## 0.4.2 - 2026-11-29
 
